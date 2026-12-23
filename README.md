@@ -3,7 +3,7 @@ Official downloads, public beta releases, player documentation and updates for 1
 
 ## Public player documentation — 23 December 2026
 
-The following three PDF publications are approved for public distribution as documentation previews of version 0.9.1377 RC2c. The game itself is not yet publicly released. Interface and rules details are subject to revision before release.
+The following three PDF publications are approved for public distribution as documentation previews of version 0.9.1377 RC2c. The first limited public beta is distributed through Battleward. Interface and rules details are subject to revision during beta.
 
 | Guide | Description |
 | --- | --- |
@@ -17,7 +17,7 @@ Questions and player feedback: contact@battleward.com.
 
 ## Game downloads
 
-No game installer or playable build is published here yet. The game remains under review; the illustrated manual is a public documentation preview.
+The free single-player beta 0.9.1377 RC2c is distributed through [Battleward’s official beta registration and download page](https://battleward.com/originals/1939-europe-in-flames/#beta-registration). The first wave is limited to 500 verified Battleward accounts; existing participants may re-download. No unrestricted playable build is hosted in this repository.
 
 ### Documentation integrity (SHA-256)
 - `EIF_Player_Reference_Guide.pdf`: `30634fd46771fcd6930e515dcfa155a5343fec4d8e847eba377cc26c6a96491b`
