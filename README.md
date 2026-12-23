@@ -1,2 +1,23 @@
 # 1939-Europe-in-Flames-Releases
 Official downloads, public beta releases, player documentation and updates for 1939: Europe in Flames™, a free single-player WWII strategic computer wargame developed by Battleward™.
+
+## Public player documentation — 23 December 2026
+
+The following two PDF guides are approved for public distribution as documentation previews of version 0.9.1377 RC2c. The game itself is not yet publicly released. Interface and rules details are subject to revision before release.
+
+| Guide | Description |
+| --- | --- |
+| [Player Quick Start Guide (PDF)](Documentation/EIF_Player_Quick_Start_Guide.pdf) | Six-page illustrated introduction, controls, first campaign, combat, and saving. |
+| [Player Reference Guide (PDF)](Documentation/EIF_Player_Reference_Guide.pdf) | Six-page quick reference for combat, terrain, attrition, supply, resources, phases and victory conditions. |
+
+These guides are free for personal use. Obtain updates from the official [Battleward website](https://battleward.com/) and this repository. Please preserve the included artwork credits and third-party notices.
+
+Questions and player feedback: contact@battleward.com.
+
+## Game downloads
+
+No game installer or playable build is published here yet. The full rulebook and game remain under review.
+
+### Guide integrity (SHA-256)
+- `EIF_Player_Reference_Guide.pdf`: `30634fd46771fcd6930e515dcfa155a5343fec4d8e847eba377cc26c6a96491b`
+- `EIF_Player_Quick_Start_Guide.pdf`: `98d55b2b3fbe17758d30ec25b21ff7b872d17fd34493fab1cfaca3703967b16f`
