@@ -3,21 +3,23 @@ Official downloads, public beta releases, player documentation and updates for 1
 
 ## Public player documentation — 23 December 2026
 
-The following two PDF guides are approved for public distribution as documentation previews of version 0.9.1377 RC2c. The game itself is not yet publicly released. Interface and rules details are subject to revision before release.
+The following three PDF publications are approved for public distribution as documentation previews of version 0.9.1377 RC2c. The game itself is not yet publicly released. Interface and rules details are subject to revision before release.
 
 | Guide | Description |
 | --- | --- |
 | [Player Quick Start Guide (PDF)](Documentation/EIF_Player_Quick_Start_Guide.pdf) | Six-page illustrated introduction, controls, first campaign, combat, and saving. |
 | [Player Reference Guide (PDF)](Documentation/EIF_Player_Reference_Guide.pdf) | Six-page quick reference for combat, terrain, attrition, supply, resources, phases and victory conditions. |
+| [Illustrated Player's Manual and Rulebook (PDF)](Documentation/EIF_Illustrated_Players_Manual.pdf) | 30-page illustrated manual covering the interface, turn sequence, rules, examples and index. |
 
-These guides are free for personal use. Obtain updates from the official [Battleward website](https://battleward.com/) and this repository. Please preserve the included artwork credits and third-party notices.
+These publications are free for personal use. Obtain updates from the official [Battleward website](https://battleward.com/) and this repository. Please preserve the included artwork credits and third-party notices.
 
 Questions and player feedback: contact@battleward.com.
 
 ## Game downloads
 
-No game installer or playable build is published here yet. The full rulebook and game remain under review.
+No game installer or playable build is published here yet. The game remains under review; the illustrated manual is a public documentation preview.
 
-### Guide integrity (SHA-256)
+### Documentation integrity (SHA-256)
 - `EIF_Player_Reference_Guide.pdf`: `30634fd46771fcd6930e515dcfa155a5343fec4d8e847eba377cc26c6a96491b`
 - `EIF_Player_Quick_Start_Guide.pdf`: `98d55b2b3fbe17758d30ec25b21ff7b872d17fd34493fab1cfaca3703967b16f`
+- `EIF_Illustrated_Players_Manual.pdf`: `283a17d857f8c379b40a6ad636ee0932d9c454dce35692310aeeb9d939259793`
