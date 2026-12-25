@@ -16,6 +16,11 @@ These publications are free for personal use. Obtain updates from the official [
 
 Questions and player feedback: contact@battleward.com.
 
+
+## Official press & media kit
+
+Download the [press and media assets (ZIP)](Press/EIF_RC2c_Press_Media.zip) and [companion player guides (ZIP)](Press/EIF_RC2c_Player_Guides.zip), or visit the [press kit index](Press/README.md). No beta place is required for these media files. The playable game remains on Battleward.
+
 ## Game downloads
 
 The free single-player beta 0.9.1377 RC2c is distributed through [Battleward’s official beta registration and download page](https://battleward.com/originals/1939-europe-in-flames/#beta-registration). The first wave is limited to 500 verified Battleward accounts; existing participants may re-download. No unrestricted playable build is hosted in this repository.
